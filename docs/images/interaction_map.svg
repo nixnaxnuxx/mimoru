@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="620" viewBox="0 0 1400 620">
+  <rect width="1400" height="620" fill="#fff"/>
+  <text x="700" y="58" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#111827">Interaction Map</text>
+  <text x="700" y="92" text-anchor="middle" font-family="Arial" font-size="18" fill="#64748b">Stable gestures and limited voice commands are mapped to expressive robot motions.</text>
+
+  <g font-family="Arial">
+    <text x="315" y="145" text-anchor="middle" font-size="26" font-weight="700" fill="#be185d">Gesture input</text>
+    <text x="1085" y="145" text-anchor="middle" font-size="26" font-weight="700" fill="#166534">Voice input</text>
+
+    <g fill="#fff1f7" stroke="#f472b6" stroke-width="2">
+      <rect x="80" y="180" width="470" height="58" rx="14"/><rect x="80" y="252" width="470" height="58" rx="14"/><rect x="80" y="324" width="470" height="58" rx="14"/><rect x="80" y="396" width="470" height="58" rx="14"/><rect x="80" y="468" width="470" height="58" rx="14"/>
+    </g>
+    <g font-size="18" fill="#334155">
+      <text x="315" y="216" text-anchor="middle">Waving → WAVE</text>
+      <text x="315" y="288" text-anchor="middle">Open palm → GREETING</text>
+      <text x="315" y="360" text-anchor="middle">Point left → TURN_LEFT</text>
+      <text x="315" y="432" text-anchor="middle">Point right → TURN_RIGHT</text>
+      <text x="315" y="504" text-anchor="middle">Both hands raised → DANCE</text>
+    </g>
+
+    <g fill="#eefbf5" stroke="#4ade80" stroke-width="2">
+      <rect x="850" y="180" width="470" height="58" rx="14"/><rect x="850" y="252" width="470" height="58" rx="14"/><rect x="850" y="324" width="470" height="58" rx="14"/><rect x="850" y="396" width="470" height="58" rx="14"/><rect x="850" y="468" width="470" height="58" rx="14"/>
+    </g>
+    <g font-size="18" fill="#334155">
+      <text x="1085" y="216" text-anchor="middle">“Mimoru forward / backward” → locomotion</text>
+      <text x="1085" y="288" text-anchor="middle">“Mimoru left / right” → turning</text>
+      <text x="1085" y="360" text-anchor="middle">“Mimoru wave / greeting / curious” → expression</text>
+      <text x="1085" y="432" text-anchor="middle">“Mimoru rest / stand / dance” → posture / routine</text>
+      <text x="1085" y="504" text-anchor="middle">“Mimoru stop” → immediate STOP</text>
+    </g>
+
+    <rect x="585" y="210" width="230" height="275" rx="26" fill="#f8fafc" stroke="#94a3b8" stroke-width="2.5"/>
+    <text x="700" y="263" text-anchor="middle" font-size="22" font-weight="700" fill="#0f172a">Arbitration</text>
+    <text x="700" y="303" text-anchor="middle" font-size="16" fill="#475569">Emergency STOP</text>
+    <text x="700" y="333" text-anchor="middle" font-size="16" fill="#475569">Voice STOP</text>
+    <text x="700" y="363" text-anchor="middle" font-size="16" fill="#475569">Manual control</text>
+    <text x="700" y="393" text-anchor="middle" font-size="16" fill="#475569">Voice</text>
+    <text x="700" y="423" text-anchor="middle" font-size="16" fill="#475569">Gesture</text>
+    <text x="700" y="453" text-anchor="middle" font-size="16" fill="#475569">Auto / Idle</text>
+  </g>
+</svg>

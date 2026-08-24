@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Mimoru: Phase 7 Integrated Demonstration Software"
+message: "If you use this software or build on Mimoru, please cite the repository and associated project work."
+type: software
+authors:
+  - family-names: Azis
+    given-names: Fatin Amanina
+year: 2026
+repository-code: "https://github.com/nixnaxnuxx/mimoru"
